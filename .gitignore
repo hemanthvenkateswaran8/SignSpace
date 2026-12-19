@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+
+# Secrets, models and data
+.env
+.env.local
+*.pt
+*.pth
+*.onnx
+*.task
+*.wav
+*.mp4
+frontend/mobile/firebase_options.dart
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/

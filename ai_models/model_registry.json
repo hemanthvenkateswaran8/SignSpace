@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "feature_dim": 462,
+  "language_identification": {
+    "id": "language_id_temporal_v1",
+    "role": "language_identification",
+    "language": "UNIFIED",
+    "architecture": "temporal-cnn",
+    "kind": "torchscript",
+    "checkpoint": "ai_models/Unified/checkpoints/language_id.pt",
+    "labels": "ai_models/Unified/labels/language_id.json",
+    "validation": "ai_models/Unified/validation.json",
+    "feature_dim": 462
+  },
+  "recognizers": [
+    {
+      "id": "asl_recognizer_v1",
+      "role": "recognizer",
+      "language": "ASL",
+      "architecture": "i3d",
+      "kind": "torchscript",
+      "checkpoint": "ai_models/ASL/checkpoints/asl_i3d.pt",
+      "labels": "ai_models/ASL/labels/wlasl.json",
+      "validation": "ai_models/ASL/validation.json",
+      "feature_dim": 462
+    },
+    {
+      "id": "isl_recognizer_v1",
+      "role": "recognizer",
+      "language": "ISL",
+      "architecture": "swin3d-s",
+      "kind": "torchscript",
+      "checkpoint": "ai_models/ISL/checkpoints/isl_swin3d_s.pt",
+      "labels": "ai_models/ISL/labels/isl.json",
+      "validation": "ai_models/ISL/validation.json",
+      "feature_dim": 462
+    }
+  ],
+  "translator": {
+    "id": "english_translator_v1",
+    "role": "translator",
+    "architecture": "seq2seq",
+    "kind": "python",
+    "module": "ai_models/Unified/translator_adapter.py",
+    "class_name": "Translator",
+    "validation": "ai_models/Unified/translator_validation.json"
+  }
+}

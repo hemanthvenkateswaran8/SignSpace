@@ -1,0 +1,6 @@
+{
+  "smoke_test_passed": false,
+  "reason": "No verified language-identification checkpoint provided",
+  "accuracy_evaluated": false,
+  "metrics": {}
+}

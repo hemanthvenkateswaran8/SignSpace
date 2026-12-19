@@ -1,0 +1,8 @@
+{
+  "smoke_test_passed": false,
+  "checked_at": "2026-12-18T15:03:00.059965+00:00",
+  "reason": "ModuleNotFoundError: No module named 'torch'",
+  "accuracy_evaluated": false,
+  "metrics": {},
+  "note": "Compatibility only; run a held-out accuracy evaluation separately"
+}
